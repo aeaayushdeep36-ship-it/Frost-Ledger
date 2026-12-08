@@ -1,0 +1,27 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background: var(--bg-canopy);
+  color: var(--ink-ivory);
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg-canopy);
+  color: var(--ink-ivory);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(99, 185, 131, 0.28);
+  color: var(--ink-ivory);
+}

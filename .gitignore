@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Production build & Wrangler local state
+dist/
+.wrangler/
+
+# Environment variables
+.env
+.env.*
+*.local
+
+# Logs & caches
+npm-debug.log*
+.vite/
+coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
