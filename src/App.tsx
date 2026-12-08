@@ -175,11 +175,18 @@ export default function App() {
         {/* Top Bar */}
         <header className="relative z-20 flex flex-wrap items-start justify-between gap-6 px-6 pt-7 md:px-14 md:pt-9">
           <div className="select-none">
-            <h1
-              className="m-0 font-display italic leading-[0.88] tracking-[-0.03em] text-ivory drop-shadow-[0_2px_22px_rgba(4,12,8,0.55)]"
-              style={{ fontSize: 'clamp(2.4rem, 5vw, 4.5rem)' }}
-            >
-              FrostLedger
+            <h1 className="m-0 flex items-center gap-3 md:gap-4">
+              <img
+                src="/assets/brand/frostledger-logo.png"
+                alt=""
+                aria-hidden="true"
+                className="h-11 w-auto shrink-0 drop-shadow-[0_4px_18px_rgba(4,12,8,0.6)] md:h-14"
+              />
+              <img
+                src="/assets/brand/frostledger-wordmark.png"
+                alt="FrostLedger"
+                className="h-9 w-auto object-contain drop-shadow-[0_2px_22px_rgba(4,12,8,0.55)] md:h-12"
+              />
             </h1>
             <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ivory/85">
               EPA AIM Act · 40 CFR 84.106
@@ -528,8 +535,20 @@ export default function App() {
         <div className="relative z-10 mx-auto max-w-6xl">
           <div className="flex flex-wrap items-baseline justify-between gap-6 border-b border-ivory/12 pb-8">
             <div>
-              <span className="font-display text-2xl italic text-ivory">FrostLedger</span>
-              <p className="mt-1 text-xs text-sage">
+              <div className="flex items-center gap-2.5">
+                <img
+                  src="/assets/brand/frostledger-logo.png"
+                  alt=""
+                  aria-hidden="true"
+                  className="h-7 w-auto shrink-0"
+                />
+                <img
+                  src="/assets/brand/frostledger-wordmark.png"
+                  alt="FrostLedger"
+                  className="h-6 w-auto object-contain"
+                />
+              </div>
+              <p className="mt-1.5 text-xs text-sage">
                 Browser-native HFC Refrigerant Leak Auditor &amp; EPA AIM Act (40 CFR 84.106)
                 Compliance Studio.
               </p>

@@ -88,10 +88,20 @@ export function MaskedPreloader({ ready, error, onRetry }: MaskedPreloaderProps)
             </div>
           ) : (
             <div className="flex w-full max-w-xs flex-col items-center text-center">
-              <span className="font-display text-4xl italic tracking-[-0.02em] text-ivory">
-                FrostLedger
-              </span>
-              <span className="mt-2 font-mono text-[10px] uppercase tracking-[0.22em] text-sage">
+              <div className="flex items-center gap-3">
+                <img
+                  src="/assets/brand/frostledger-logo.png"
+                  alt=""
+                  aria-hidden="true"
+                  className="h-10 w-auto shrink-0"
+                />
+                <img
+                  src="/assets/brand/frostledger-wordmark.png"
+                  alt="FrostLedger"
+                  className="h-9 w-auto object-contain"
+                />
+              </div>
+              <span className="mt-2.5 font-mono text-[10px] uppercase tracking-[0.22em] text-sage">
                 40 CFR 84.106 · Entering Canopy
               </span>
               <div className="mt-6 h-[1.5px] w-full overflow-hidden rounded-full bg-ivory/15">
