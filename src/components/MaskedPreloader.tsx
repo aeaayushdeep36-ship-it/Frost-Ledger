@@ -88,13 +88,7 @@ export function MaskedPreloader({ ready, error, onRetry }: MaskedPreloaderProps)
             </div>
           ) : (
             <div className="flex w-full max-w-xs flex-col items-center text-center">
-              <div className="flex items-center gap-3">
-                <img
-                  src="/assets/brand/frostledger-logo.png"
-                  alt=""
-                  aria-hidden="true"
-                  className="h-10 w-auto shrink-0"
-                />
+              <div className="flex items-center justify-center">
                 <img
                   src="/assets/brand/frostledger-wordmark.png"
                   alt="FrostLedger"

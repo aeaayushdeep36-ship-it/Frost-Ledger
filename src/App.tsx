@@ -175,13 +175,7 @@ export default function App() {
         {/* Top Bar */}
         <header className="relative z-20 flex flex-wrap items-start justify-between gap-6 px-6 pt-7 md:px-14 md:pt-9">
           <div className="select-none">
-            <h1 className="m-0 flex items-center gap-3 md:gap-4">
-              <img
-                src="/assets/brand/frostledger-logo.png"
-                alt=""
-                aria-hidden="true"
-                className="h-11 w-auto shrink-0 drop-shadow-[0_4px_18px_rgba(4,12,8,0.6)] md:h-14"
-              />
+            <h1 className="m-0 flex items-center">
               <img
                 src="/assets/brand/frostledger-wordmark.png"
                 alt="FrostLedger"
@@ -246,8 +240,9 @@ export default function App() {
                   Every unfixed refrigerant leak leaves an invisible plume over the canopy.
                 </h2>
                 <p className="mt-2.5 text-xs leading-relaxed text-sage">
-                  Move your cursor through the morning light to shift the canopy depth. Scroll down
-                  to audit 15-lb EPA compliance clocks, simulate low-GWP swaps, and export binders.
+                  Brush your cursor across the overhanging boughs and ferns to rustle the canopy in
+                  the morning light. Scroll down to audit 15-lb EPA compliance clocks, simulate
+                  low-GWP swaps, and export binders.
                 </p>
               </div>
 
@@ -535,13 +530,7 @@ export default function App() {
         <div className="relative z-10 mx-auto max-w-6xl">
           <div className="flex flex-wrap items-baseline justify-between gap-6 border-b border-ivory/12 pb-8">
             <div>
-              <div className="flex items-center gap-2.5">
-                <img
-                  src="/assets/brand/frostledger-logo.png"
-                  alt=""
-                  aria-hidden="true"
-                  className="h-7 w-auto shrink-0"
-                />
+              <div className="flex items-center">
                 <img
                   src="/assets/brand/frostledger-wordmark.png"
                   alt="FrostLedger"
